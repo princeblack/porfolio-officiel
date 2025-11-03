@@ -1,0 +1,29 @@
+<svg width="640" height="480" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradCyberGov" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c5cff"/>
+      <stop offset="50%" stop-color="#ff6b6b"/>
+      <stop offset="100%" stop-color="#ff9f43"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="48" fill="#0d141f"/>
+  <rect x="56" y="70" width="528" height="360" rx="32" fill="#121b2a"/>
+  <g transform="translate(96,116)">
+    <rect width="160" height="216" rx="18" fill="#1c2536" stroke="url(#gradCyberGov)" stroke-width="2"/>
+    <rect x="32" y="40" width="96" height="14" rx="7" fill="#ffffff22"/>
+    <rect x="32" y="72" width="96" height="14" rx="7" fill="url(#gradCyberGov)" opacity=".6"/>
+    <rect x="32" y="104" width="96" height="14" rx="7" fill="#ffffff12"/>
+    <rect x="32" y="136" width="96" height="14" rx="7" fill="#ffffff1f"/>
+  </g>
+  <g transform="translate(280,116)">
+    <rect width="236" height="216" rx="18" fill="#1c2536"/>
+    <rect x="32" y="40" width="172" height="18" rx="9" fill="#ffffff18"/>
+    <rect x="32" y="72" width="140" height="14" rx="7" fill="url(#gradCyberGov)" opacity=".4"/>
+    <rect x="32" y="104" width="172" height="14" rx="7" fill="#ffffff14"/>
+    <rect x="32" y="136" width="200" height="14" rx="7" fill="#ffffff10"/>
+    <rect x="32" y="168" width="180" height="14" rx="7" fill="url(#gradCyberGov)" opacity=".4"/>
+  </g>
+  <text x="72" y="420" font-size="44" font-family="Sora, sans-serif" font-weight="700" fill="#ffffffcc">
+    Governance Playbooks
+  </text>
+</svg>

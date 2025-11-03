@@ -1,0 +1,23 @@
+<svg width="640" height="480" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradCyberA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c5cff"/>
+      <stop offset="50%" stop-color="#ff6b6b"/>
+      <stop offset="100%" stop-color="#ff9f43"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="48" fill="#08121f"/>
+  <rect x="48" y="60" width="544" height="360" rx="32" fill="#0d1a2a"/>
+  <rect x="72" y="100" width="496" height="80" rx="22" fill="url(#gradCyberA)" opacity=".25"/>
+  <g stroke="url(#gradCyberA)" stroke-width="2" fill="none">
+    <rect x="120" y="160" width="200" height="200" rx="28"/>
+    <rect x="328" y="188" width="172" height="144" rx="24" opacity=".6"/>
+    <path d="M320 212 H328 M300 212 H120 V360 H320 V212 Z" opacity=".4"/>
+  </g>
+  <circle cx="220" cy="260" r="48" fill="url(#gradCyberA)" opacity=".4"/>
+  <circle cx="392" cy="260" r="22" fill="#ffffff11"/>
+  <rect x="100" y="360" width="440" height="28" rx="14" fill="#ffffff11"/>
+  <text x="72" y="420" font-size="44" font-family="Sora, sans-serif" font-weight="700" fill="#ffffffcc">
+    Secure Infrastructure Blueprint
+  </text>
+</svg>

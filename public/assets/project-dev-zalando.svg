@@ -1,0 +1,26 @@
+<svg width="640" height="480" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradZalando" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="50%" stop-color="#ff9f43"/>
+      <stop offset="100%" stop-color="#7c5cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="48" fill="#151515"/>
+  <rect x="40" y="60" width="560" height="360" rx="32" fill="#1f1f1f"/>
+  <rect x="64" y="96" width="512" height="88" rx="20" fill="url(#gradZalando)" opacity=".35"/>
+  <circle cx="120" cy="140" r="16" fill="#ffffff33"/>
+  <circle cx="168" cy="140" r="16" fill="#ffffff55"/>
+  <circle cx="216" cy="140" r="16" fill="#ffffff33"/>
+  <rect x="64" y="220" width="220" height="160" rx="18" fill="#1f1f1f" stroke="url(#gradZalando)" stroke-width="2"/>
+  <rect x="300" y="220" width="276" height="160" rx="18" fill="#1f1f1f" stroke="#ffffff14" stroke-width="1.5"/>
+  <rect x="84" y="240" width="180" height="18" rx="9" fill="#ffffff22"/>
+  <rect x="84" y="272" width="160" height="12" rx="6" fill="url(#gradZalando)"/>
+  <rect x="84" y="300" width="128" height="12" rx="6" fill="#ffffff1a"/>
+  <rect x="324" y="240" width="220" height="24" rx="12" fill="#ffffff1a"/>
+  <rect x="324" y="280" width="190" height="18" rx="9" fill="#ffffff11"/>
+  <rect x="324" y="312" width="200" height="18" rx="9" fill="url(#gradZalando)" opacity=".4"/>
+  <text x="64" y="420" font-size="44" font-family="Sora, sans-serif" font-weight="700" fill="#ffffffd8">
+    Zalando Experimentation
+  </text>
+</svg>
